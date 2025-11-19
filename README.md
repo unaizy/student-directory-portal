@@ -18,7 +18,8 @@ The StudentCard component is a reusable component that displays individual stude
 - **Props**: 
   - 
 ame - Student's full name
-  - ollNumber - Student's roll/ID number
+  - 
+ollNumber - Student's roll/ID number
   - course - Course enrolled in
   - email - Student email address
   - skills - Array of skills (rendered using map())
@@ -173,7 +174,7 @@ Each student has:
 
 ## Links
 
-- **GitHub Repository**: [https://github.com/unaizy/student-directory.git](https://github.com/unaizy/student-directory.git)
+- **GitHub Repository**: 
 - **Live Deployment**: [Ready for deployment on Vercel/Netlify]
 
 ## Available Scripts
