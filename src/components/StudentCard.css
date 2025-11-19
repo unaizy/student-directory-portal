@@ -1,0 +1,131 @@
+.student-card {
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.student-card:hover {
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+  border-color: #007bff;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.student-name {
+  margin: 0;
+  font-size: 1.3em;
+  color: #333;
+}
+
+.roll-number {
+  margin: 5px 0 0 0;
+  font-size: 0.9em;
+  color: #666;
+}
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.85em;
+  text-transform: uppercase;
+}
+
+.status-badge.active {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.status-badge.inactive {
+  background-color: #e2e3e5;
+  color: #383d41;
+  border: 1px solid #d6d8db;
+}
+
+.card-body {
+  padding: 0;
+}
+
+.info-section {
+  margin-bottom: 15px;
+}
+
+.info-section p {
+  margin: 8px 0;
+  font-size: 0.95em;
+  color: #555;
+}
+
+.info-section a {
+  color: #007bff;
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.info-section a:hover {
+  text-decoration: underline;
+}
+
+.skills-section {
+  margin-top: 15px;
+}
+
+.skills-label {
+  margin: 0 0 10px 0;
+  font-size: 0.95em;
+  color: #333;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-badge {
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85em;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.skill-badge:hover {
+  background: linear-gradient(135deg, #0056b3, #004085);
+}
+
+@media (max-width: 768px) {
+  .student-card {
+    padding: 15px;
+    margin-bottom: 15px;
+  }
+
+  .card-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .status-badge {
+    align-self: flex-start;
+  }
+
+  .student-name {
+    font-size: 1.1em;
+  }
+}
